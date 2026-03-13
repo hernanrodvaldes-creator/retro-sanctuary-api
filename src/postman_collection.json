@@ -1,0 +1,81 @@
+{
+  "info": {
+    "name": "Retro Sanctuary API",
+    "_postman_id": "123456",
+    "description": "Colección para probar la API Retro Sanctuary",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+
+    {
+      "name": "Register User",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/auth/register",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "auth", "register"]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nombre\": \"Hernan\",\n  \"email\": \"hernan@mail.com\",\n  \"password\": \"123456\"\n}"
+        }
+      }
+    },
+
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/auth/login",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "auth", "login"]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"hernan@mail.com\",\n  \"password\": \"123456\"\n}"
+        }
+      }
+    },
+
+    {
+      "name": "Get Consoles",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/api/consoles",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "consoles"]
+        }
+      }
+    },
+
+    {
+      "name": "Get Games",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/api/games",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "games"]
+        }
+      }
+    }
+
+  ]
+}
